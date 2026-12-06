@@ -1,0 +1,1151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EliteHomes - Your Dream Home Awaits</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <script>window.FontAwesomeConfig = { autoReplaceSvg: "nest" };</script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/js/all.min.js" crossorigin="anonymous" referrerpolicy="no-referrer"></script>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ============ HEADER ============ -->
+  <header class="eh-header" id="header">
+    <div class="container">
+      <div class="eh-header-inner">
+        <div class="eh-brand-wrap">
+          <span class="eh-brand">EliteHomes</span>
+        </div>
+
+        <nav class="eh-nav">
+          <a href="#hero-section" class="eh-nav-link eh-nav-active">Home</a>
+
+          <div class="eh-nav-item" id="propertiesDropdown">
+            <button type="button" class="eh-nav-link eh-nav-toggle" id="propertiesToggle" aria-expanded="false" aria-controls="megaMenu">
+              Properties <i class="fas fa-chevron-down eh-nav-caret"></i>
+            </button>
+
+            <div class="eh-mega" id="megaMenu">
+              <div class="eh-mega-grid">
+                <div class="eh-mega-col">
+                  <h3 class="eh-mega-title">Featured Properties</h3>
+                  <div class="eh-mega-list">
+                    <a href="#" class="eh-mega-item">
+                      <div class="eh-mega-item-row">
+                        <img src="images/property-luxury-villa.jpg" alt="Luxury Home" class="eh-mega-thumb" />
+                        <div class="eh-mega-item-text">
+                          <h4 class="eh-mega-item-name">Luxury Villa</h4>
+                          <p class="eh-mega-item-meta">$2.5M &bull; 5 beds &bull; 4 baths</p>
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="eh-mega-item">
+                      <div class="eh-mega-item-row">
+                        <img src="images/property-modern-apartment.jpg" alt="Modern Apartment" class="eh-mega-thumb" />
+                        <div class="eh-mega-item-text">
+                          <h4 class="eh-mega-item-name">Modern Apartment</h4>
+                          <p class="eh-mega-item-meta">$850K &bull; 2 beds &bull; 2 baths</p>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="eh-mega-col">
+                  <h3 class="eh-mega-title">Property Types</h3>
+                  <ul class="eh-mega-types">
+                    <li><a href="#" class="eh-mega-type"><i class="fas fa-home"></i><span>Single Family Homes</span></a></li>
+                    <li><a href="#" class="eh-mega-type"><i class="fas fa-building"></i><span>Apartments</span></a></li>
+                    <li><a href="#" class="eh-mega-type"><i class="fas fa-warehouse"></i><span>Condominiums</span></a></li>
+                    <li><a href="#" class="eh-mega-type"><i class="fas fa-store"></i><span>Commercial</span></a></li>
+                    <li><a href="#" class="eh-mega-type"><i class="fas fa-tree"></i><span>Land &amp; Lots</span></a></li>
+                  </ul>
+                </div>
+
+                <div class="eh-mega-col">
+                  <h3 class="eh-mega-title">Popular Locations</h3>
+                  <div class="eh-mega-list">
+                    <a href="#" class="eh-mega-loc">
+                      <div class="eh-loc-img" style="background-image:url('images/location-new-york.jpg')">
+                        <div class="eh-loc-overlay"></div>
+                        <div class="eh-loc-body">
+                          <span class="eh-loc-name">New York</span>
+                          <span class="eh-loc-count">2,145 Properties</span>
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="eh-mega-loc">
+                      <div class="eh-loc-img" style="background-image:url('images/location-los-angeles.jpg')">
+                        <div class="eh-loc-overlay"></div>
+                        <div class="eh-loc-body">
+                          <span class="eh-loc-name">Los Angeles</span>
+                          <span class="eh-loc-count">1,873 Properties</span>
+                        </div>
+                      </div>
+                    </a>
+                    <a href="#" class="eh-mega-loc">
+                      <div class="eh-loc-img" style="background-image:url('images/location-miami.jpg')">
+                        <div class="eh-loc-overlay"></div>
+                        <div class="eh-loc-body">
+                          <span class="eh-loc-name">Miami</span>
+                          <span class="eh-loc-count">1,526 Properties</span>
+                        </div>
+                      </div>
+                    </a>
+                  </div>
+                </div>
+
+                <div class="eh-mega-col">
+                  <h3 class="eh-mega-title">Resources</h3>
+                  <div class="eh-mega-res">
+                    <a href="#" class="eh-res-card eh-res-violet">
+                      <div class="eh-res-body">
+                        <div class="eh-res-head">
+                          <div class="eh-res-icon"><i class="fas fa-book-open"></i></div>
+                          <h4 class="eh-res-title">Buying Guide</h4>
+                        </div>
+                        <p class="eh-res-text">Essential tips and strategies for first-time homebuyers</p>
+                        <div class="eh-res-link"><span>Learn More</span><i class="fas fa-arrow-right"></i></div>
+                      </div>
+                      <div class="eh-res-glow"></div>
+                    </a>
+                    <a href="#" class="eh-res-card eh-res-green">
+                      <div class="eh-res-body">
+                        <div class="eh-res-head">
+                          <div class="eh-res-icon"><i class="fas fa-chart-line"></i></div>
+                          <h4 class="eh-res-title">Investment Tips</h4>
+                        </div>
+                        <p class="eh-res-text">Smart strategies for property investment success</p>
+                        <div class="eh-res-link"><span>Learn More</span><i class="fas fa-arrow-right"></i></div>
+                      </div>
+                      <div class="eh-res-glow"></div>
+                    </a>
+                    <a href="#" class="eh-res-card eh-res-purple">
+                      <div class="eh-res-body">
+                        <div class="eh-res-head">
+                          <div class="eh-res-icon"><i class="fas fa-file-alt"></i></div>
+                          <h4 class="eh-res-title">Market Reports</h4>
+                        </div>
+                        <p class="eh-res-text">In-depth analysis of real estate market trends</p>
+                        <div class="eh-res-link"><span>Learn More</span><i class="fas fa-arrow-right"></i></div>
+                      </div>
+                      <div class="eh-res-glow"></div>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <a href="#services-tabs" class="eh-nav-link">Services</a>
+          <a href="#testimonials" class="eh-nav-link">Testimonials</a>
+          <a href="#faq-section" class="eh-nav-link">FAQ</a>
+          <a href="#contact-section" class="eh-nav-link">Contact</a>
+        </nav>
+
+        <button class="eh-burger" type="button" id="mobileMenuButton" data-bs-toggle="collapse" data-bs-target="#mobileMenu" aria-controls="mobileMenu" aria-expanded="false" aria-label="Toggle navigation">
+          <svg class="eh-burger-svg" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
+            <path class="eh-icon-menu" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16" />
+            <path class="eh-icon-close" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile navigation -->
+    <div class="collapse eh-mobile-menu" id="mobileMenu">
+      <nav class="eh-mobile-nav">
+        <a href="#hero-section" class="eh-mobile-link">Home</a>
+
+        <div class="eh-mobile-dropdown">
+          <button class="eh-mobile-link eh-mobile-toggle" type="button" data-bs-toggle="collapse" data-bs-target="#mobileProperties" aria-expanded="false" aria-controls="mobileProperties">
+            <span>Properties</span>
+            <i class="fas fa-chevron-down eh-mobile-caret"></i>
+          </button>
+          <div class="collapse eh-mobile-sub" id="mobileProperties">
+            <div class="eh-m-sub-block">
+              <h3 class="eh-m-sub-title">Featured Properties</h3>
+              <div class="eh-m-featured">
+                <a href="#" class="eh-m-featured-card">
+                  <div class="eh-m-featured-row">
+                    <img src="images/property-luxury-villa.jpg" alt="Luxury Home" class="eh-m-thumb" />
+                    <div class="eh-m-featured-text">
+                      <h4 class="eh-m-featured-name">Luxury Villa</h4>
+                      <p class="eh-m-featured-meta">$2.5M &bull; 5 beds &bull; 4 baths</p>
+                    </div>
+                  </div>
+                </a>
+                <a href="#" class="eh-m-featured-card">
+                  <div class="eh-m-featured-row">
+                    <img src="images/property-modern-apartment.jpg" alt="Modern Apartment" class="eh-m-thumb" />
+                    <div class="eh-m-featured-text">
+                      <h4 class="eh-m-featured-name">Modern Apartment</h4>
+                      <p class="eh-m-featured-meta">$850K &bull; 2 beds &bull; 2 baths</p>
+                    </div>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="eh-m-sub-block">
+              <h3 class="eh-m-sub-title">Property Types</h3>
+              <ul class="eh-m-types">
+                <li><a href="#" class="eh-m-type"><i class="fas fa-home"></i><span>Single Family Homes</span></a></li>
+                <li><a href="#" class="eh-m-type"><i class="fas fa-building"></i><span>Apartments</span></a></li>
+                <li><a href="#" class="eh-m-type"><i class="fas fa-warehouse"></i><span>Condominiums</span></a></li>
+                <li><a href="#" class="eh-m-type"><i class="fas fa-store"></i><span>Commercial</span></a></li>
+                <li><a href="#" class="eh-m-type"><i class="fas fa-tree"></i><span>Land &amp; Lots</span></a></li>
+              </ul>
+            </div>
+
+            <div class="eh-m-sub-block">
+              <h3 class="eh-m-sub-title">Popular Locations</h3>
+              <div class="eh-m-locs">
+                <a href="#" class="eh-m-loc">
+                  <div class="eh-m-loc-img" style="background-image:url('images/location-new-york.jpg')">
+                    <div class="eh-loc-overlay"></div>
+                    <div class="eh-m-loc-body"><span class="eh-m-loc-name">New York</span><span class="eh-m-loc-count">2,145 Properties</span></div>
+                  </div>
+                </a>
+                <a href="#" class="eh-m-loc">
+                  <div class="eh-m-loc-img" style="background-image:url('images/location-los-angeles.jpg')">
+                    <div class="eh-loc-overlay"></div>
+                    <div class="eh-m-loc-body"><span class="eh-m-loc-name">Los Angeles</span><span class="eh-m-loc-count">1,873 Properties</span></div>
+                  </div>
+                </a>
+                <a href="#" class="eh-m-loc">
+                  <div class="eh-m-loc-img" style="background-image:url('images/location-miami.jpg')">
+                    <div class="eh-loc-overlay"></div>
+                    <div class="eh-m-loc-body"><span class="eh-m-loc-name">Miami</span><span class="eh-m-loc-count">1,526 Properties</span></div>
+                  </div>
+                </a>
+              </div>
+            </div>
+
+            <div class="eh-m-sub-block">
+              <h3 class="eh-m-sub-title">Resources</h3>
+              <div class="eh-m-res">
+                <a href="#" class="eh-m-res-card eh-res-violet">
+                  <div class="eh-m-res-head"><div class="eh-m-res-icon"><i class="fas fa-book-open"></i></div><h4 class="eh-m-res-title">Buying Guide</h4></div>
+                  <p class="eh-m-res-text">Essential tips and strategies for first-time homebuyers</p>
+                </a>
+                <a href="#" class="eh-m-res-card eh-res-green">
+                  <div class="eh-m-res-head"><div class="eh-m-res-icon"><i class="fas fa-chart-line"></i></div><h4 class="eh-m-res-title">Investment Tips</h4></div>
+                  <p class="eh-m-res-text">Smart strategies for property investment success</p>
+                </a>
+                <a href="#" class="eh-m-res-card eh-res-purple">
+                  <div class="eh-m-res-head"><div class="eh-m-res-icon"><i class="fas fa-file-alt"></i></div><h4 class="eh-m-res-title">Market Reports</h4></div>
+                  <p class="eh-m-res-text">In-depth analysis of real estate market trends</p>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <a href="#services-tabs" class="eh-mobile-link">Services</a>
+        <a href="#testimonials" class="eh-mobile-link">Testimonials</a>
+        <a href="#faq-section" class="eh-mobile-link">FAQ</a>
+        <a href="#contact-section" class="eh-mobile-link">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============ HERO ============ -->
+  <section class="eh-hero" id="hero-section">
+    <div class="eh-hero-inner">
+      <div class="eh-hero-content">
+        <h1 class="eh-hero-title">Find Your Dream Home</h1>
+        <p class="eh-hero-text">Discover exceptional properties in prime locations. From modern condos to luxury estates, we help you find the perfect place to call home.</p>
+
+        <div class="eh-search-card">
+          <div class="eh-search-grid eh-search-grid-top">
+            <div class="eh-search-wide">
+              <label class="eh-label" for="searchLocation">Location</label>
+              <div class="eh-input-wrap">
+                <i class="fas fa-map-marker-alt eh-input-icon" aria-hidden="true"></i>
+                <input type="text" id="searchLocation" class="form-control eh-input eh-input-with-icon" placeholder="Enter city, neighborhood, or ZIP code" />
+              </div>
+            </div>
+            <div>
+              <label class="eh-label" for="searchType">Property Type</label>
+              <select id="searchType" class="form-select eh-input eh-select">
+                <option>All Types</option>
+                <option>House</option>
+                <option>Apartment</option>
+                <option>Condo</option>
+                <option>Townhouse</option>
+              </select>
+            </div>
+            <div>
+              <label class="eh-label" for="searchPrice">Price Range</label>
+              <select id="searchPrice" class="form-select eh-input eh-select">
+                <option>Any Price</option>
+                <option>$0 - $500K</option>
+                <option>$500K - $1M</option>
+                <option>$1M - $2M</option>
+                <option>$2M+</option>
+              </select>
+            </div>
+          </div>
+
+          <div class="eh-search-grid eh-search-grid-bottom">
+            <div>
+              <label class="eh-label" for="searchBeds">Bedrooms</label>
+              <select id="searchBeds" class="form-select eh-input eh-select">
+                <option>Any</option>
+                <option>1+</option>
+                <option>2+</option>
+                <option>3+</option>
+                <option>4+</option>
+                <option>5+</option>
+              </select>
+            </div>
+            <div>
+              <label class="eh-label" for="searchBaths">Bathrooms</label>
+              <select id="searchBaths" class="form-select eh-input eh-select">
+                <option>Any</option>
+                <option>1+</option>
+                <option>2+</option>
+                <option>3+</option>
+                <option>4+</option>
+              </select>
+            </div>
+            <div>
+              <label class="eh-label" for="searchMinSqft">Min Sq Ft</label>
+              <input type="number" id="searchMinSqft" class="form-control eh-input" placeholder="1,000" />
+            </div>
+            <div>
+              <label class="eh-label" for="searchMaxSqft">Max Sq Ft</label>
+              <input type="number" id="searchMaxSqft" class="form-control eh-input" placeholder="5,000" />
+            </div>
+          </div>
+
+          <button type="button" class="btn eh-btn-search">
+            <i class="fas fa-search" aria-hidden="true"></i>
+            Search Properties
+          </button>
+        </div>
+
+        <div class="eh-stats">
+          <div class="eh-stat">
+            <div class="eh-stat-value">15,000+</div>
+            <div class="eh-stat-label">Active Listings</div>
+          </div>
+          <div class="eh-stat">
+            <div class="eh-stat-value">98%</div>
+            <div class="eh-stat-label">Client Satisfaction</div>
+          </div>
+          <div class="eh-stat">
+            <div class="eh-stat-value">500+</div>
+            <div class="eh-stat-label">Expert Agents</div>
+          </div>
+          <div class="eh-stat">
+            <div class="eh-stat-value">25</div>
+            <div class="eh-stat-label">Years Experience</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FEATURED PROPERTIES ============ -->
+  <section class="eh-section eh-bg-gray-50" id="featured-properties">
+    <div class="container">
+      <div class="eh-section-head">
+        <div class="eh-badge-row">
+          <div class="eh-badge-line eh-line-left"></div>
+          <span class="eh-badge">Premium Collection</span>
+          <div class="eh-badge-line eh-line-right"></div>
+        </div>
+        <h2 class="eh-section-title"><span class="eh-title-gradient">Featured Properties</span></h2>
+        <p class="eh-section-sub">Discover our handpicked selection of premium properties in the most desirable locations</p>
+      </div>
+
+      <div class="row eh-gap-8 eh-properties-row">
+        <div class="eh-lg-4">
+          <div class="eh-property-card">
+            <div class="eh-property-media">
+              <img src="images/featured-properties-1.jpg" alt="modern luxury house with pool, contemporary architecture, beautiful garden" class="eh-property-img" />
+              <div class="eh-tag eh-tag-violet">Featured</div>
+              <div class="eh-fav"><i class="fas fa-heart" aria-hidden="true"></i></div>
+              <div class="eh-photos"><i class="fas fa-camera" aria-hidden="true"></i>24 Photos</div>
+            </div>
+            <div class="eh-property-body">
+              <div class="eh-property-pricerow">
+                <div class="eh-price">$2,850,000</div>
+                <div class="eh-price-sqft">Price per sq ft: $425</div>
+              </div>
+              <div class="eh-property-meta">
+                <span>4 beds</span><span class="eh-sep">&bull;</span><span>3.5 baths</span><span class="eh-sep">&bull;</span><span>6,720 sqft</span>
+              </div>
+              <p class="eh-property-name">Modern Luxury Estate</p>
+              <p class="eh-property-address">1234 Beverly Hills Drive, Beverly Hills, CA 90210</p>
+              <div class="eh-property-foot">
+                <div class="eh-agent">
+                  <img src="images/avatar-2.jpg" alt="Agent" class="eh-agent-img" />
+                  <span class="eh-agent-name">John Mitchell</span>
+                </div>
+                <button type="button" class="btn eh-btn-tour">Schedule Tour</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="eh-lg-4">
+          <div class="eh-property-card">
+            <div class="eh-property-media">
+              <img src="images/featured-properties-2.jpg" alt="elegant downtown penthouse apartment with city view, modern interior design" class="eh-property-img" />
+              <div class="eh-tag eh-tag-green">New Listing</div>
+              <div class="eh-fav"><i class="fas fa-heart" aria-hidden="true"></i></div>
+              <div class="eh-photos"><i class="fas fa-camera" aria-hidden="true"></i>18 Photos</div>
+            </div>
+            <div class="eh-property-body">
+              <div class="eh-property-pricerow">
+                <div class="eh-price">$1,425,000</div>
+                <div class="eh-price-sqft">Price per sq ft: $650</div>
+              </div>
+              <div class="eh-property-meta">
+                <span>3 beds</span><span class="eh-sep">&bull;</span><span>2.5 baths</span><span class="eh-sep">&bull;</span><span>2,192 sqft</span>
+              </div>
+              <p class="eh-property-name">Downtown Penthouse</p>
+              <p class="eh-property-address">789 Metropolitan Ave, New York, NY 10001</p>
+              <div class="eh-property-foot">
+                <div class="eh-agent">
+                  <img src="images/avatar-5.jpg" alt="Agent" class="eh-agent-img" />
+                  <span class="eh-agent-name">Emily Rodriguez</span>
+                </div>
+                <button type="button" class="btn eh-btn-tour">Schedule Tour</button>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="eh-lg-4">
+          <div class="eh-property-card">
+            <div class="eh-property-media">
+              <img src="images/featured-properties-3.jpg" alt="cozy suburban family home with front yard, traditional architecture, welcoming entrance" class="eh-property-img" />
+              <div class="eh-tag eh-tag-amber">Price Drop</div>
+              <div class="eh-fav"><i class="fas fa-heart" aria-hidden="true"></i></div>
+              <div class="eh-photos"><i class="fas fa-camera" aria-hidden="true"></i>32 Photos</div>
+            </div>
+            <div class="eh-property-body">
+              <div class="eh-property-pricerow">
+                <div class="eh-price">$875,000</div>
+                <div class="eh-price-sqft eh-price-old">$925,000</div>
+              </div>
+              <div class="eh-property-meta">
+                <span>5 beds</span><span class="eh-sep">&bull;</span><span>4 baths</span><span class="eh-sep">&bull;</span><span>3,845 sqft</span>
+              </div>
+              <p class="eh-property-name">Family Suburban Home</p>
+              <p class="eh-property-address">456 Oak Tree Lane, Austin, TX 78701</p>
+              <div class="eh-property-foot">
+                <div class="eh-agent">
+                  <img src="images/avatar-3.jpg" alt="Agent" class="eh-agent-img" />
+                  <span class="eh-agent-name">Michael Chen</span>
+                </div>
+                <button type="button" class="btn eh-btn-tour">Schedule Tour</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <div class="eh-center">
+        <button type="button" class="btn eh-btn-primary">View All Properties <i class="fas fa-arrow-right" aria-hidden="true"></i></button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ SERVICES ============ -->
+  <section class="eh-section eh-bg-white" id="services-tabs">
+    <div class="container">
+      <div class="eh-section-head">
+        <div class="eh-badge-row">
+          <div class="eh-badge-line eh-line-left"></div>
+          <span class="eh-badge">What We Offer</span>
+          <div class="eh-badge-line eh-line-right"></div>
+        </div>
+        <h2 class="eh-section-title"><span class="eh-title-gradient">Our Services</span></h2>
+        <p class="eh-section-sub">Comprehensive real estate solutions tailored to your needs</p>
+      </div>
+
+      <div class="eh-services-inner">
+        <div class="eh-tabs-wrap">
+          <ul class="nav eh-tabs" id="servicesTabs" role="tablist">
+            <li class="eh-tab-item" role="presentation">
+              <button class="eh-tab active" id="buying-tab" data-bs-toggle="tab" data-bs-target="#buying" type="button" role="tab" aria-controls="buying" aria-selected="true"><i class="fas fa-home" aria-hidden="true"></i>Buying</button>
+            </li>
+            <li class="eh-tab-item" role="presentation">
+              <button class="eh-tab" id="selling-tab" data-bs-toggle="tab" data-bs-target="#selling" type="button" role="tab" aria-controls="selling" aria-selected="false"><i class="fas fa-dollar-sign" aria-hidden="true"></i>Selling</button>
+            </li>
+            <li class="eh-tab-item" role="presentation">
+              <button class="eh-tab" id="renting-tab" data-bs-toggle="tab" data-bs-target="#renting" type="button" role="tab" aria-controls="renting" aria-selected="false"><i class="fas fa-key" aria-hidden="true"></i>Renting</button>
+            </li>
+            <li class="eh-tab-item" role="presentation">
+              <button class="eh-tab" id="investing-tab" data-bs-toggle="tab" data-bs-target="#investing" type="button" role="tab" aria-controls="investing" aria-selected="false"><i class="fas fa-chart-bar" aria-hidden="true"></i>Investing</button>
+            </li>
+            <li class="eh-tab-item" role="presentation">
+              <button class="eh-tab" id="commercial-tab" data-bs-toggle="tab" data-bs-target="#commercial" type="button" role="tab" aria-controls="commercial" aria-selected="false"><i class="fas fa-building" aria-hidden="true"></i>Commercial</button>
+            </li>
+          </ul>
+        </div>
+
+        <div class="tab-content eh-tab-content" id="servicesTabsContent">
+          <div class="tab-pane fade show active" id="buying" role="tabpanel" aria-labelledby="buying-tab">
+            <div class="row g-5 align-items-center">
+              <div class="eh-lg-6">
+                <h3 class="eh-service-title">Home Buying Made Simple</h3>
+                <p class="eh-service-lead">Our expert team guides you through every step of the home buying process, from initial search to closing day.</p>
+                <div class="eh-feature-list">
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-violet"><i class="fas fa-search" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Property Search</h4>
+                      <p class="eh-feature-text">Access exclusive listings and get notified of new properties that match your criteria.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-violet"><i class="fas fa-calculator" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Financial Planning</h4>
+                      <p class="eh-feature-text">Get pre-approved for mortgages and understand your budget with our financial experts.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-violet"><i class="fas fa-handshake" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Negotiation Support</h4>
+                      <p class="eh-feature-text">Our skilled negotiators ensure you get the best possible deal on your dream home.</p>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="btn eh-btn-service eh-btn-violet">Start Your Search</button>
+              </div>
+              <div class="eh-lg-6">
+                <div class="eh-service-media">
+                  <img src="images/service-buying.jpg" alt="happy family with real estate agent holding house keys, modern home in background" class="eh-service-img" />
+                  <div class="eh-service-stat eh-stat-left">
+                    <div class="eh-service-stat-value eh-text-violet">98%</div>
+                    <div class="eh-service-stat-label">Success Rate</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="selling" role="tabpanel" aria-labelledby="selling-tab">
+            <div class="row g-5 align-items-center">
+              <div class="eh-lg-6">
+                <h3 class="eh-service-title">Maximize Your Home's Value</h3>
+                <p class="eh-service-lead">Sell your property quickly and for the best price with our comprehensive marketing strategy and expert guidance.</p>
+                <div class="eh-feature-list">
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-green"><i class="fas fa-chart-line" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Market Analysis</h4>
+                      <p class="eh-feature-text">Get a comprehensive market analysis to price your home competitively.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-green"><i class="fas fa-camera" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Professional Marketing</h4>
+                      <p class="eh-feature-text">High-quality photography, virtual tours, and multi-channel marketing campaigns.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-green"><i class="fas fa-users" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Buyer Screening</h4>
+                      <p class="eh-feature-text">We pre-qualify buyers to ensure serious inquiries and smooth transactions.</p>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="btn eh-btn-service eh-btn-green">Get Home Valuation</button>
+              </div>
+              <div class="eh-lg-6">
+                <div class="eh-service-media">
+                  <img src="images/service-selling.jpg" alt="real estate agent showing house to potential buyers, professional marketing materials" class="eh-service-img" />
+                  <div class="eh-service-stat eh-stat-right">
+                    <div class="eh-service-stat-value eh-text-green">21 days</div>
+                    <div class="eh-service-stat-label">Avg. Time to Sell</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="renting" role="tabpanel" aria-labelledby="renting-tab">
+            <div class="row g-5 align-items-center">
+              <div class="eh-lg-6">
+                <h3 class="eh-service-title">Premium Rental Properties</h3>
+                <p class="eh-service-lead">Find your perfect rental home with our extensive portfolio of quality properties and personalized service.</p>
+                <div class="eh-feature-list">
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-purple"><i class="fas fa-map-marked-alt" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Prime Locations</h4>
+                      <p class="eh-feature-text">Access rentals in the most desirable neighborhoods and communities.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-purple"><i class="fas fa-shield-alt" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Verified Properties</h4>
+                      <p class="eh-feature-text">All our rental properties are thoroughly inspected and verified for quality.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-purple"><i class="fas fa-tools" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">24/7 Support</h4>
+                      <p class="eh-feature-text">Round-the-clock maintenance and tenant support services.</p>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="btn eh-btn-service eh-btn-purple">Browse Rentals</button>
+              </div>
+              <div class="eh-lg-6">
+                <div class="eh-service-media">
+                  <img src="images/service-renting.jpg" alt="modern apartment interior, furnished rental property, city view" class="eh-service-img" />
+                  <div class="eh-service-stat eh-stat-left">
+                    <div class="eh-service-stat-value eh-text-purple">5,000+</div>
+                    <div class="eh-service-stat-label">Available Rentals</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="investing" role="tabpanel" aria-labelledby="investing-tab">
+            <div class="row g-5 align-items-center">
+              <div class="eh-lg-6">
+                <h3 class="eh-service-title">Real Estate Investment</h3>
+                <p class="eh-service-lead">Build wealth through strategic real estate investments with our expert guidance and market insights.</p>
+                <div class="eh-feature-list">
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-yellow"><i class="fas fa-chart-pie" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Portfolio Analysis</h4>
+                      <p class="eh-feature-text">Comprehensive analysis of investment opportunities and portfolio optimization.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-yellow"><i class="fas fa-money-bill-wave" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">ROI Projections</h4>
+                      <p class="eh-feature-text">Detailed return on investment calculations and market forecasting.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-yellow"><i class="fas fa-cog" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Property Management</h4>
+                      <p class="eh-feature-text">Full-service property management for hands-off investment experience.</p>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="btn eh-btn-service eh-btn-yellow">Explore Investments</button>
+              </div>
+              <div class="eh-lg-6">
+                <div class="eh-service-media">
+                  <img src="images/service-investing.jpg" alt="investment property portfolio, financial charts, real estate analytics" class="eh-service-img" />
+                  <div class="eh-service-stat eh-stat-right">
+                    <div class="eh-service-stat-value eh-text-yellow">15%</div>
+                    <div class="eh-service-stat-label">Avg. Annual ROI</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="tab-pane fade" id="commercial" role="tabpanel" aria-labelledby="commercial-tab">
+            <div class="row g-5 align-items-center">
+              <div class="eh-lg-6">
+                <h3 class="eh-service-title">Commercial Real Estate</h3>
+                <p class="eh-service-lead">Expert commercial real estate services for businesses, investors, and developers.</p>
+                <div class="eh-feature-list">
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-indigo"><i class="fas fa-building" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Office Spaces</h4>
+                      <p class="eh-feature-text">Prime office locations for businesses of all sizes and industries.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-indigo"><i class="fas fa-warehouse" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Industrial Properties</h4>
+                      <p class="eh-feature-text">Warehouses, manufacturing facilities, and distribution centers.</p>
+                    </div>
+                  </div>
+                  <div class="eh-feature">
+                    <div class="eh-feature-icon eh-icon-indigo"><i class="fas fa-store" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-feature-title">Retail Spaces</h4>
+                      <p class="eh-feature-text">High-traffic retail locations and shopping center opportunities.</p>
+                    </div>
+                  </div>
+                </div>
+                <button type="button" class="btn eh-btn-service eh-btn-indigo">View Commercial Properties</button>
+              </div>
+              <div class="eh-lg-6">
+                <div class="eh-service-media">
+                  <img src="images/service-commercial.jpg" alt="modern office building, commercial real estate, business district skyline" class="eh-service-img" />
+                  <div class="eh-service-stat eh-stat-left">
+                    <div class="eh-service-stat-value eh-text-indigo">$2.5B</div>
+                    <div class="eh-service-stat-label">Commercial Volume</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ TESTIMONIALS ============ -->
+  <section class="eh-testimonials" id="testimonials">
+    <div class="container">
+      <div class="eh-section-head">
+        <div class="eh-badge-row">
+          <div class="eh-badge-line eh-line-left-amber"></div>
+          <span class="eh-badge">Client Stories</span>
+          <div class="eh-badge-line eh-line-right-amber"></div>
+        </div>
+        <h2 class="eh-section-title"><span class="eh-title-white">What Our Clients Say</span></h2>
+        <p class="eh-section-sub eh-sub-violet">Hear from satisfied homeowners who found their dream properties with EliteHomes</p>
+      </div>
+
+      <div class="eh-carousel" id="testimonialCarousel">
+        <div class="carousel slide eh-carousel-box" id="testimonialSliderBox" data-bs-ride="carousel" data-bs-interval="5000">
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <div class="eh-slide">
+                <div class="eh-testimonial">
+                  <div class="eh-stars-row">
+                    <div class="eh-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <span class="eh-rating">5.0 out of 5</span>
+                  </div>
+                  <blockquote class="eh-quote">"EliteHomes made our home buying experience absolutely seamless. Sarah and her team went above and beyond to help us find the perfect family home in Beverly Hills. Their market knowledge and negotiation skills saved us over $100,000 on our purchase. We couldn't be happier!"</blockquote>
+                  <div class="eh-client">
+                    <img src="images/avatar-1.jpg" alt="Client" class="eh-client-img" />
+                    <div class="eh-client-body">
+                      <h4 class="eh-client-name">Jennifer &amp; Mark Thompson</h4>
+                      <p class="eh-client-role">Beverly Hills Homeowners</p>
+                      <p class="eh-client-note">Purchased $2.8M Family Estate</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="eh-slide">
+                <div class="eh-testimonial">
+                  <div class="eh-stars-row">
+                    <div class="eh-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <span class="eh-rating">5.0 out of 5</span>
+                  </div>
+                  <blockquote class="eh-quote">"As first-time investors, we were nervous about entering the real estate market. The EliteHomes investment team provided incredible guidance and helped us build a portfolio that's already generating 18% annual returns. Their expertise is unmatched."</blockquote>
+                  <div class="eh-client">
+                    <img src="images/avatar-2.jpg" alt="Client" class="eh-client-img" />
+                    <div class="eh-client-body">
+                      <h4 class="eh-client-name">David Rodriguez</h4>
+                      <p class="eh-client-role">Real Estate Investor</p>
+                      <p class="eh-client-note">$1.2M Investment Portfolio</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="eh-slide">
+                <div class="eh-testimonial">
+                  <div class="eh-stars-row">
+                    <div class="eh-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <span class="eh-rating">5.0 out of 5</span>
+                  </div>
+                  <blockquote class="eh-quote">"Selling our Manhattan penthouse was stress-free thanks to EliteHomes. They marketed it beautifully, brought qualified buyers, and we sold for 15% above asking price in just 10 days. Their professional photography and staging made all the difference."</blockquote>
+                  <div class="eh-client">
+                    <img src="images/avatar-5.jpg" alt="Client" class="eh-client-img" />
+                    <div class="eh-client-body">
+                      <h4 class="eh-client-name">Amanda Chen</h4>
+                      <p class="eh-client-role">Manhattan Seller</p>
+                      <p class="eh-client-note">Sold $3.2M Penthouse</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="carousel-item">
+              <div class="eh-slide">
+                <div class="eh-testimonial">
+                  <div class="eh-stars-row">
+                    <div class="eh-stars"><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i></div>
+                    <span class="eh-rating">5.0 out of 5</span>
+                  </div>
+                  <blockquote class="eh-quote">"Our company needed to relocate to a larger office space quickly. EliteHomes' commercial team found us the perfect building in downtown Austin with flexible lease terms and great amenities. They handled everything professionally and efficiently."</blockquote>
+                  <div class="eh-client">
+                    <img src="images/avatar-3.jpg" alt="Client" class="eh-client-img" />
+                    <div class="eh-client-body">
+                      <h4 class="eh-client-name">Michael Foster</h4>
+                      <p class="eh-client-role">CEO, TechStart Inc.</p>
+                      <p class="eh-client-note">15,000 sq ft Office Lease</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <button class="eh-car-btn eh-car-prev" type="button" data-bs-target="#testimonialSliderBox" data-bs-slide="prev" aria-label="Previous">
+            <i class="fas fa-chevron-left" aria-hidden="true"></i>
+          </button>
+          <button class="eh-car-btn eh-car-next" type="button" data-bs-target="#testimonialSliderBox" data-bs-slide="next" aria-label="Next">
+            <i class="fas fa-chevron-right" aria-hidden="true"></i>
+          </button>
+
+          <div class="eh-dots">
+            <button type="button" class="eh-dot eh-dot-active" data-bs-target="#testimonialSliderBox" data-bs-slide-to="0" aria-label="Slide 1"></button>
+            <button type="button" class="eh-dot" data-bs-target="#testimonialSliderBox" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            <button type="button" class="eh-dot" data-bs-target="#testimonialSliderBox" data-bs-slide-to="2" aria-label="Slide 3"></button>
+            <button type="button" class="eh-dot" data-bs-target="#testimonialSliderBox" data-bs-slide-to="3" aria-label="Slide 4"></button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FAQ ============ -->
+  <section class="eh-section eh-bg-gray-50" id="faq-section">
+    <div class="container">
+      <div class="eh-section-head">
+        <div class="eh-badge-row eh-badge-row-top">
+          <div class="eh-badge-line eh-line-left"></div>
+          <span class="eh-badge">Help Center</span>
+          <div class="eh-badge-line eh-line-right"></div>
+        </div>
+        <h2 class="eh-section-title eh-title-mt"><span class="eh-title-gradient eh-title-gradient-alt">Frequently Asked Questions</span></h2>
+        <p class="eh-section-sub">Get answers to the most common questions about buying, selling, and investing in real estate</p>
+      </div>
+
+      <div class="eh-faq-list">
+        <div class="accordion eh-faq" id="faqAccordion">
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading1">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq1" aria-expanded="false" aria-controls="faq1">
+                <span class="eh-faq-question">How do I know if I'm ready to buy a home?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq1" class="accordion-collapse collapse" aria-labelledby="faqHeading1" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>You're ready to buy a home when you have stable income, a good credit score (typically 620+), a down payment saved (usually 10-20% of the home price), and you plan to stay in the area for at least 3-5 years. Our team can help assess your financial readiness and connect you with mortgage pre-approval services.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading2">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq2" aria-expanded="false" aria-controls="faq2">
+                <span class="eh-faq-question">What's the best time of year to sell my home?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq2" class="accordion-collapse collapse" aria-labelledby="faqHeading2" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>Spring and early summer (March through June) are traditionally the best times to sell, as buyers are more active and homes show better with good weather. However, market conditions, local factors, and your personal timeline are more important than the season. We can help you determine the optimal timing based on current market conditions in your area.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading3">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq3" aria-expanded="false" aria-controls="faq3">
+                <span class="eh-faq-question">How much should I offer on a house?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq3" class="accordion-collapse collapse" aria-labelledby="faqHeading3" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>Your offer should be based on comparable sales in the area, the home's condition, current market conditions, and your budget. In competitive markets, you might need to offer at or above asking price. Our agents will provide a detailed comparative market analysis (CMA) to help you make a competitive yet reasonable offer.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading4">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq4" aria-expanded="false" aria-controls="faq4">
+                <span class="eh-faq-question">What are closing costs and who pays them?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq4" class="accordion-collapse collapse" aria-labelledby="faqHeading4" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>Closing costs typically range from 2-5% of the home's purchase price and include fees for loan origination, appraisal, title insurance, attorney fees, and taxes. Both buyers and sellers have closing costs, though they vary by location and can be negotiated. We'll provide a detailed breakdown of expected costs early in the process.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading5">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq5" aria-expanded="false" aria-controls="faq5">
+                <span class="eh-faq-question">Should I get a home inspection?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq5" class="accordion-collapse collapse" aria-labelledby="faqHeading5" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>Yes, absolutely! A professional home inspection typically costs $300-600 but can save you thousands by identifying potential issues before you buy. We recommend inspections for all property types and can connect you with qualified, licensed inspectors in your area.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading6">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq6" aria-expanded="false" aria-controls="faq6">
+                <span class="eh-faq-question">How long does it take to buy or sell a home?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq6" class="accordion-collapse collapse" aria-labelledby="faqHeading6" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>For buyers, the process typically takes 30-45 days from offer acceptance to closing, though finding the right home can take weeks or months. For sellers, the average time on market varies by location and price range, but our properties typically sell within 28 days. We'll provide realistic timelines based on your specific situation and local market conditions.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="accordion-item eh-faq-item">
+            <h3 class="accordion-header eh-faq-header" id="faqHeading7">
+              <button class="accordion-button eh-faq-button collapsed" type="button" data-bs-toggle="collapse" data-bs-target="#faq7" aria-expanded="false" aria-controls="faq7">
+                <span class="eh-faq-question">What makes EliteHomes different from other real estate companies?</span>
+                <i class="fas fa-chevron-down eh-faq-caret" aria-hidden="true"></i>
+              </button>
+            </h3>
+            <div id="faq7" class="accordion-collapse collapse" aria-labelledby="faqHeading7" data-bs-parent="#faqAccordion">
+              <div class="accordion-body eh-faq-body">
+                <p>We combine cutting-edge technology with personalized service, offering virtual tours, AI-powered property matching, comprehensive market analytics, and a dedicated team of experts for each client. Our 98% client satisfaction rate and average 21-day selling time speak to our commitment to excellence and results.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONTACT ============ -->
+  <section class="eh-contact" id="contact-section">
+    <div class="eh-contact-deco">
+      <div class="eh-deco-circle eh-deco-tr"></div>
+      <div class="eh-deco-circle eh-deco-bl"></div>
+      <div class="eh-deco-mid">
+        <div class="eh-deco-ring eh-ring-1"></div>
+        <div class="eh-deco-ring eh-ring-2"></div>
+      </div>
+    </div>
+
+    <div class="container eh-contact-inner">
+      <div class="eh-section-head">
+        <div class="eh-badge-row eh-badge-row-top">
+          <div class="eh-badge-line eh-line-left"></div>
+          <span class="eh-badge eh-badge-glass">Contact Us</span>
+          <div class="eh-badge-line eh-line-right"></div>
+        </div>
+        <h2 class="eh-section-title eh-title-mt"><span class="eh-title-gradient">Get In Touch</span></h2>
+        <p class="eh-section-sub eh-sub-lead">Ready to start your real estate journey? Our expert team is here to help you every step of the way</p>
+      </div>
+
+      <div class="eh-contact-wrap">
+        <div class="row eh-gap-6 eh-contact-cards">
+          <div class="eh-md-6 eh-lg-3">
+            <div class="eh-info-card eh-card-violet">
+              <div class="eh-info-icon eh-icon-bg-violet"><i class="fas fa-phone-alt fa-flip-horizontal" aria-hidden="true"></i></div>
+              <h3 class="eh-info-title">Call Us</h3>
+              <p class="eh-info-text">Mon-Fri from 8am to 5pm</p>
+              <a href="tel:+15551234567" class="eh-info-link eh-link-violet">+1 (555) 123-4567</a>
+            </div>
+          </div>
+          <div class="eh-md-6 eh-lg-3">
+            <div class="eh-info-card eh-card-purple">
+              <div class="eh-info-icon eh-icon-bg-purple"><i class="fas fa-envelope" aria-hidden="true"></i></div>
+              <h3 class="eh-info-title">Email Us</h3>
+              <p class="eh-info-text">We'll respond within 24hrs</p>
+              <a href="mailto:info@elitehomes.com" class="eh-info-link eh-link-purple">info@elitehomes.com</a>
+            </div>
+          </div>
+          <div class="eh-md-6 eh-lg-3">
+            <div class="eh-info-card eh-card-fuchsia">
+              <div class="eh-info-icon eh-icon-bg-fuchsia"><i class="fas fa-map-marker-alt" aria-hidden="true"></i></div>
+              <span class="eh-info-title eh-info-title-inline">Visit Us</span>ge
+              <p class="eh-info-text">Come say hello</p>
+              <p class="eh-info-link eh-link-pink">Beverly Hills, CA</p>
+            </div>
+          </div>
+          <div class="eh-md-6 eh-lg-3">
+            <div class="eh-info-card eh-card-indigo">
+              <div class="eh-info-icon eh-icon-bg-indigo"><i class="fas fa-comments" aria-hidden="true"></i></div>
+              <h3 class="eh-info-title">Live Chat</h3>
+              <p class="eh-info-text">Available 24/7</p>
+              <span class="eh-info-link eh-link-indigo">Start chatting &rarr;</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="row eh-gap-8 eh-contact-main">
+          <div class="eh-lg-4">
+            <div class="eh-contact-side">
+              <div class="eh-details-card">
+                <h3 class="eh-details-title">Contact Information</h3>
+                <div class="eh-details-list">
+                  <div class="eh-detail">
+                    <div class="eh-detail-icon"><i class="fas fa-map-marker-alt eh-text-violet" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-detail-title">Address</h4>
+                      <p class="eh-detail-text">1234 Luxury Boulevard<br />Beverly Hills, CA 90210</p>
+                    </div>
+                  </div>
+                  <div class="eh-detail">
+                    <div class="eh-detail-icon"><i class="fas fa-phone eh-text-purple" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-detail-title">Phone</h4>
+                      <div class="eh-detail-links">
+                        <a href="tel:+15551234567">+1 (555) 123-4567</a>
+                        <a href="tel:+15559876543">+1 (555) 987-6543</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="eh-detail">
+                    <div class="eh-detail-icon"><i class="fas fa-envelope eh-text-pink" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-detail-title">Email</h4>
+                      <div class="eh-detail-links">
+                        <a href="mailto:info@elitehomes.com">info@elitehomes.com</a>
+                        <a href="mailto:support@elitehomes.com">support@elitehomes.com</a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="eh-detail">
+                    <div class="eh-detail-icon"><i class="fas fa-clock eh-text-indigo" aria-hidden="true"></i></div>
+                    <div>
+                      <h4 class="eh-detail-title">Working Hours</h4>
+                      <p class="eh-detail-text">Mon-Fri: 8:00 AM - 8:00 PM<br />Sat-Sun: 9:00 AM - 6:00 PM</p>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="eh-social-card">
+                <h3 class="eh-social-title">Connect With Us</h3>
+                <p class="eh-social-text">Follow us on social media for updates and insights</p>
+                <div class="eh-social-grid">
+                  <a href="#" class="eh-social-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+                  <a href="#" class="eh-social-link" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+                  <a href="#" class="eh-social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+                  <a href="#" class="eh-social-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+                  <a href="#" class="eh-social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <div class="eh-lg-8">
+            <div class="eh-form-card">
+              <div class="eh-form-head">
+                <h3 class="eh-form-title">Send us a message</h3>
+                <p class="eh-form-sub">Fill out the form below and we'll get back to you as soon as possible</p>
+              </div>
+
+              <form class="eh-form" novalidate>
+                <div class="eh-form-grid">
+                  <div>
+                    <label class="eh-field-label" for="firstName">First Name <span class="eh-req">*</span></label>
+                    <input type="text" id="firstName" class="form-control eh-field" placeholder="John" required />
+                  </div>
+                  <div>
+                    <label class="eh-field-label" for="lastName">Last Name <span class="eh-req">*</span></label>
+                    <input type="text" id="lastName" class="form-control eh-field" placeholder="Doe" required />
+                  </div>
+                </div>
+
+                <div class="eh-form-grid">
+                  <div>
+                    <label class="eh-field-label" for="emailAddress">Email Address <span class="eh-req">*</span></label>
+                    <input type="email" id="emailAddress" class="form-control eh-field" placeholder="john@example.com" required />
+                  </div>
+                  <div>
+                    <label class="eh-field-label" for="phoneNumber">Phone Number</label>
+                    <input type="tel" id="phoneNumber" class="form-control eh-field" placeholder="+1 (555) 000-0000" />
+                  </div>
+                </div>
+
+                <div class="eh-form-row">
+                  <label class="eh-field-label" for="interest">I'm interested in</label>
+                  <select id="interest" class="form-select eh-field eh-field-select">
+                    <option>Select a service</option>
+                    <option>Buying a home</option>
+                    <option>Selling a home</option>
+                    <option>Renting a property</option>
+                    <option>Investment opportunities</option>
+                    <option>Commercial real estate</option>
+                    <option>Property management</option>
+                    <option>Market consultation</option>
+                  </select>
+                </div>
+
+                <div class="eh-form-row">
+                  <label class="eh-field-label" for="message">Your Message <span class="eh-req">*</span></label>
+                  <textarea id="message" rows="5" class="form-control eh-field eh-textarea" placeholder="Tell us about your real estate needs..." required></textarea>
+                </div>
+
+                <div class="eh-check-row">
+                  <input type="checkbox" id="newsletter" class="form-check-input eh-check" />
+                  <label for="newsletter" class="eh-check-label">I agree to receive marketing communications and updates from EliteHomes</label>
+                </div>
+
+                <button type="submit" class="btn eh-btn-submit">
+                  <span>Send Message</span>
+                  <i class="fas fa-paper-plane" aria-hidden="true"></i>
+                </button>
+
+                <p class="eh-form-note">We respect your privacy. Your information will never be shared.</p>
+              </form>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ FOOTER ============ -->
+  <footer class="eh-footer">
+    <div class="container">
+      <div class="eh-footer-top">
+        <div class="eh-footer-brand"><span class="eh-footer-logo">EliteHomes</span></div>
+        <div class="eh-footer-copy"><p>&copy; 2025 EliteHomes. All rights reserved.</p></div>
+        <div class="eh-footer-social">
+          <a href="#" class="eh-footer-link" aria-label="Facebook"><i class="fab fa-facebook-f" aria-hidden="true"></i></a>
+          <a href="#" class="eh-footer-link" aria-label="Twitter"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+          <a href="#" class="eh-footer-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+          <a href="#" class="eh-footer-link" aria-label="LinkedIn"><i class="fab fa-linkedin-in" aria-hidden="true"></i></a>
+        </div>
+      </div>
+
+      <div class="eh-footer-divider"></div>
+
+      <div class="eh-footer-bottom">
+        <p>Made with <i class="fas fa-heart" aria-hidden="true"></i> for finding your dream home</p>
+      </div>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
